@@ -1,0 +1,241 @@
+/* ============================================================
+   NovaOS 11 — design tokens
+   ============================================================ */
+:root {
+  --font:
+    "Inter", "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Inter", "Segoe UI Variable Display", "Segoe UI", sans-serif;
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --taskbar-h: 48px;
+  --accent: #4cc2ff;
+  --accent-rgb: 76, 194, 255;
+  --accent-ink: #04121c;
+  --ease: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --text: #f3f5f8;
+  --text-2: rgba(243, 245, 248, 0.64);
+  --text-3: rgba(243, 245, 248, 0.4);
+  --glass: rgba(24, 26, 32, 0.74);
+  --glass-strong: rgba(30, 32, 39, 0.92);
+  --glass-soft: rgba(255, 255, 255, 0.05);
+  --win: rgba(28, 30, 36, 0.86);
+  --win-head: rgba(30, 32, 39, 0.72);
+  --card: rgba(255, 255, 255, 0.045);
+  --card-hover: rgba(255, 255, 255, 0.085);
+  --card-strong: rgba(255, 255, 255, 0.09);
+  --stroke: rgba(255, 255, 255, 0.09);
+  --stroke-strong: rgba(255, 255, 255, 0.16);
+  --shadow: 0 28px 70px rgba(0, 0, 0, 0.55), 0 3px 12px rgba(0, 0, 0, 0.35);
+  --shadow-pop: 0 20px 50px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --taskbar: rgba(19, 21, 26, 0.76);
+  --field: rgba(0, 0, 0, 0.28);
+  --field-hover: rgba(0, 0, 0, 0.16);
+  --sidebar: rgba(0, 0, 0, 0.14);
+  --chart-grid: rgba(255, 255, 255, 0.07);
+  --close-hover: #c42b1c;
+  --ok: #59d18b;
+  --warn: #f2c14e;
+  --danger: #ff6b6b;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --text: #17191e;
+  --text-2: rgba(23, 25, 30, 0.62);
+  --text-3: rgba(23, 25, 30, 0.42);
+  --glass: rgba(250, 251, 253, 0.78);
+  --glass-strong: #fbfbfd;
+  --glass-soft: rgba(255, 255, 255, 0.6);
+  --win: rgba(250, 251, 253, 0.9);
+  --win-head: rgba(252, 252, 254, 0.8);
+  --card: rgba(255, 255, 255, 0.68);
+  --card-hover: rgba(255, 255, 255, 0.95);
+  --card-strong: rgba(15, 20, 30, 0.055);
+  --stroke: rgba(15, 20, 30, 0.1);
+  --stroke-strong: rgba(15, 20, 30, 0.18);
+  --shadow: 0 28px 70px rgba(20, 27, 44, 0.24), 0 3px 12px rgba(20, 27, 44, 0.12);
+  --shadow-pop: 0 20px 50px rgba(20, 27, 44, 0.22), 0 2px 8px rgba(20, 27, 44, 0.1);
+  --taskbar: rgba(246, 247, 250, 0.8);
+  --field: rgba(255, 255, 255, 0.72);
+  --field-hover: rgba(255, 255, 255, 0.9);
+  --sidebar: rgba(255, 255, 255, 0.32);
+  --chart-grid: rgba(15, 20, 30, 0.08);
+  --close-hover: #c42b1c;
+  --ok: #178a4c;
+  --warn: #a97a12;
+  --danger: #d63031;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: var(--font);
+  background: #070a12;
+  color: var(--text);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  user-select: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+::selection {
+  background: rgba(var(--accent-rgb), 0.32);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--stroke-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--stroke-strong);
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.muted {
+  color: var(--text-2);
+}
+.dim {
+  color: var(--text-3);
+}
+.mono {
+  font-family: "SF Mono", "Cascadia Code", "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+.eyebrow {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.grow {
+  flex: 1;
+}
+.divider {
+  height: 1px;
+  background: var(--stroke);
+  margin: 8px 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+}
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px) scale(0.98);
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes barShimmer {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

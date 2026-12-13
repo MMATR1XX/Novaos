@@ -1,0 +1,20 @@
+{
+  "name": "NovaOS 11 · NovaGX",
+  "short_name": "NovaOS",
+  "description": "A Windows 11 inspired desktop shell with a tunable NovaGX gaming kernel model.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04060a",
+  "theme_color": "#070a12",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/nova.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

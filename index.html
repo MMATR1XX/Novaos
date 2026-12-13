@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaOS 11 — a desktop you can tune</title>
+    <meta
+      name="description"
+      content="NovaOS 11 is a Windows 11 inspired desktop with the NovaGX gaming kernel studio and the Zephium browser. Try it in your browser, or download the offline build."
+    />
+    <meta name="theme-color" content="#05070d" />
+    <meta property="og:title" content="NovaOS 11 — a desktop you can tune" />
+    <meta
+      property="og:description"
+      content="A Windows 11 inspired desktop with a tunable gaming kernel model, built for the browser."
+    />
+    <meta property="og:image" content="/shots/desktop.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/nova.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/site/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" data-elevated="false">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="NovaOS home">
+          <img src="/nova.svg" width="26" height="26" alt="" />
+          <span>NovaOS<em>11</em></span>
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#features">Features</a>
+          <a href="#desktop">Desktop</a>
+          <a href="#download">Download</a>
+          <a href="#limits">Limits</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn ghost" href="/os.html">Open desktop</a>
+          <a class="btn solid" href="#download">Download</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="glow g1"></span>
+          <span class="glow g2"></span>
+          <span class="grid"></span>
+        </div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="pulse"></span> NovaGX 1.0.4 · build 2026.12</p>
+            <h1>A desktop you can <span class="grad">tune</span>, not just theme.</h1>
+            <p class="lede">
+              NovaOS 11 brings Windows 11 style window management to the browser, then hands you the controls that
+              normally stay hidden: scheduler quantum, preemption, frame pacing and the whole Mesa3D pipeline.
+            </p>
+            <div class="hero-cta">
+              <a class="btn solid lg" href="/os.html">
+                Launch NovaOS
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn ghost lg" href="/downloads/novaos-11.zip" download>Download build</a>
+            </div>
+            <dl class="hero-stats">
+              <div><dt>Kernel profiles</dt><dd>3 + custom</dd></div>
+              <div><dt>GPU layers</dt><dd>5 modelled</dd></div>
+              <div><dt>Built-in apps</dt><dd>9</dd></div>
+              <div><dt>Install size</dt><dd>~120 KB</dd></div>
+            </dl>
+          </div>
+
+          <figure class="hero-shot">
+            <div class="shot-frame">
+              <div class="shot-bar">
+                <span></span><span></span><span></span>
+                <em>NovaOS 11 · desktop</em>
+              </div>
+              <img src="/shots/desktop.jpg" width="1440" height="900" alt="The NovaOS 11 desktop with wallpaper, desktop icons and a centred taskbar." />
+            </div>
+            <figcaption>
+              <span class="live-dot"></span> Captured from the live build, not a mockup
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="Highlights">
+        <div class="wrap strip-inner">
+          <span><b>Window snapping</b> side-by-side layouts</span>
+          <span><b>NovaGX Studio</b> live frame telemetry</span>
+          <span><b>Zephium</b> built-in browser</span>
+          <span><b>Installable</b> works offline</span>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">What's inside</p>
+            <h2>Two products in one shell</h2>
+            <p class="section-lede">
+              The desktop is the surface. The studio underneath is where the interesting decisions live — and every
+              control feeds a live performance model instead of a static settings page.
+            </p>
+          </header>
+
+          <div class="feature-grid">
+            <article class="feature big">
+              <div class="feature-copy">
+                <span class="tagpill">NovaGX Studio</span>
+                <h3>Change the scheduler, watch the frame budget move</h3>
+                <p>
+                  Quantum, preemption mode, foreground priority boost and frame pacing all recalculate projected FPS,
+                  1% lows, latency and render score. A GPU pipeline inspector shows how RADV, VKD3D-Proton, Zink and
+                  Gallium Nine stack together, with a benchmark that stores your runs.
+                </p>
+                <ul class="ticks">
+                  <li>Three presets plus unlimited custom tuning</li>
+                  <li>Frame-time chart with 1% low tracking</li>
+                  <li>Benchmark history saved in the browser</li>
+                </ul>
+              </div>
+              <div class="feature-media">
+                <img src="/shots/studio.jpg" width="1440" height="900" alt="NovaGX Studio showing frame-rate telemetry, GPU utilisation and kernel controls." loading="lazy" />
+              </div>
+            </article>
+
+            <article class="feature">
+              <div class="feature-icon">
+                <img src="/nova.svg" alt="" width="22" height="22" />
+              </div>
+              <h3>Zephium browser</h3>
+              <p>
+                A tabbed browser built into the OS with its own start page, bookmarks, per-tab history and an honest
+                embedded-web fallback when a site refuses to be framed.
+              </p>
+              <img class="feature-inline-shot" src="/shots/zephium.jpg" width="1440" height="900" alt="The Zephium browser start page with its search bar, quick links and bookmarks." loading="lazy" />
+              <a class="textlink" href="/os.html">Open Zephium<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </article>
+
+            <article class="feature">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.5-3.3 1.9 1.9 0 0 1 1.5-3.2h1.9A2.6 2.6 0 0 0 21 11.9 9 9 0 0 0 12 3Z"/><circle cx="7.5" cy="10" r="1.1" fill="currentColor"/><circle cx="10" cy="6.8" r="1.1" fill="currentColor"/><circle cx="14.5" cy="7" r="1.1" fill="currentColor"/></svg>
+              </div>
+              <h3>Personalisation that sticks</h3>
+              <p>
+                Eight accent colours, five wallpapers, dark and light materials, centred or left taskbar. Everything
+                applies instantly and survives a reload.
+              </p>
+              <a class="textlink" href="/os.html">Try the settings<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </article>
+
+            <article class="feature wide">
+              <div class="feature-copy">
+                <span class="tagpill">Shell</span>
+                <h3>A real window manager, not screenshots of one</h3>
+                <p>
+                  Drag, resize, minimise, maximise and snap windows to halves. The start menu searches apps and files.
+                  The terminal understands <code>neofetch</code>, <code>perf</code>, <code>open kernel</code>,
+                  <code>theme dark</code> and <code>accent #8b7bff</code>.
+                </p>
+                <div class="mini-grid">
+                  <div><b>Notes</b><span>Markdown preview, autosave</span></div>
+                  <div><b>Files</b><span>Folders, search, previews</span></div>
+                  <div><b>Task Manager</b><span>End tasks, live charts</span></div>
+                  <div><b>Photos</b><span>Set wallpaper from gallery</span></div>
+                </div>
+              </div>
+              <div class="feature-media stack">
+                <img src="/shots/start.jpg" width="1440" height="900" alt="NovaOS start menu with pinned apps and recommended files." loading="lazy" />
+                <img src="/shots/light.jpg" width="1440" height="900" alt="NovaOS light theme with the Files app open." loading="lazy" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section desktop" id="desktop">
+        <div class="wrap desktop-inner">
+          <div class="desktop-copy">
+            <p class="eyebrow">Boot experience</p>
+            <h2>It boots like a machine</h2>
+            <p class="section-lede">
+              Reload and the shell walks through firmware POST, a UEFI-style boot menu and a kernel log before the
+              desktop appears. Restart from the start menu skips POST and goes straight to the kernel.
+            </p>
+            <ul class="ticks">
+              <li>Arrow keys and Enter work in the boot menu</li>
+              <li>Esc skips the whole sequence</li>
+              <li>Install it as an app and it opens fullscreen</li>
+            </ul>
+            <a class="btn ghost" href="/os.html">Watch it boot</a>
+          </div>
+          <figure class="desktop-shot">
+            <img src="/shots/boot.jpg" width="1440" height="900" alt="The NovaOS boot menu listing the NovaGX kernel, safe video mode, recovery and memory diagnostic." loading="lazy" />
+            <figcaption>Firmware and boot menu are simulated for the demo.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section download" id="download">
+        <div class="wrap">
+          <header class="section-head center">
+            <p class="eyebrow">Get it</p>
+            <h2>Download NovaOS 11</h2>
+            <p class="section-lede">
+              No account, no installer, no telemetry. Unzip the folder and double-click <code>os.html</code> — the
+              whole desktop is in that one file.
+            </p>
+          </header>
+
+          <div class="download-grid">
+            <article class="dl-card primary-card">
+              <div class="dl-head">
+                <span class="dl-icon">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.5 10l4.5 4.5L16.5 10M4.5 19.5h15"/></svg>
+                </span>
+                <div>
+                  <h3>Web build</h3>
+                  <p>novaos-11.zip · ~120 KB</p>
+                </div>
+              </div>
+              <ul class="dl-list">
+                <li>Full desktop, studio and Zephium</li>
+                <li>Settings saved per device</li>
+                <li>Runs from <code>file://</code> or any static host</li>
+              </ul>
+              <a class="btn solid full" href="/downloads/novaos-11.zip" download>
+                Download the build
+              </a>
+              <p class="dl-note">This is the browser desktop, not an ISO. The bootable image is built with <code>iso/build.sh</code>.</p>
+            </article>
+
+            <article class="dl-card">
+              <div class="dl-head">
+                <span class="dl-icon">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M9 20h6M12 17v3"/></svg>
+                </span>
+                <div>
+                  <h3>Install as an app</h3>
+                  <p>Chrome, Edge, Chromium</p>
+                </div>
+              </div>
+              <ol class="dl-steps">
+                <li>Open the desktop in your browser.</li>
+                <li>Click <b>Install</b> in the address bar.</li>
+                <li>Launch it fullscreen from your dock.</li>
+              </ol>
+              <a class="btn ghost full" href="/os.html">Open desktop</a>
+            </article>
+
+            <article class="dl-card">
+              <div class="dl-head">
+                <span class="dl-icon">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.8 6v6c0 4.5 3 7.6 7.2 9 4.2-1.4 7.2-4.5 7.2-9V6z"/></svg>
+                </span>
+                <div>
+                  <h3>Source</h3>
+                  <p>React 19 · TypeScript</p>
+                </div>
+              </div>
+              <p class="dl-body">
+                The project source stays in the workspace. Export it as a ZIP when you need to keep a copy or move it to
+                another host.
+              </p>
+              <a class="btn ghost full" href="#limits">Read the limits</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section limits" id="limits">
+        <div class="wrap limits-inner">
+          <div class="limits-copy">
+            <p class="eyebrow">Straight answers</p>
+            <h2>What this is, and what it isn't</h2>
+            <p class="section-lede">
+              NovaOS is a web desktop with a simulated kernel. Calling it bootable would be a lie, so here is the line:
+            </p>
+            <dl class="limits-list">
+              <div class="yes">
+                <dt>Real</dt>
+                <dd>Windows, snapping, start menu, files, notes, terminal commands, settings, the browser, the download.</dd>
+              </div>
+              <div class="no">
+                <dt>Simulated</dt>
+                <dd>The NovaGX scheduler, Mesa3D drivers, hardware temperatures, frame rates and the boot firmware.</dd>
+              </div>
+              <div class="no">
+                <dt>Not in the zip</dt>
+                <dd>The download is the web desktop. A bootable image needs a kernel and drivers, so it ships separately as a build kit.</dd>
+              </div>
+            </dl>
+          </div>
+          <aside class="limits-card">
+            <h3>Could this boot a PC?</h3>
+            <p>
+              Not from the zip, but yes with the build kit in the project: <code>iso/build.sh</code> produces a live
+              ISO that boots a PC straight into this desktop. It is Debian Linux with Chromium in kiosk mode — a real
+              bootable system showing NovaOS, not a NovaOS kernel. Windows apps still won't run.
+            </p>
+            <a class="textlink" href="/os.html">See the desktop first<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="wrap cta-inner">
+          <div>
+            <h2>Open it in a tab. Tune it in a minute.</h2>
+            <p>No sign-up. Your wallpaper, accent and kernel profile stay on your device.</p>
+          </div>
+          <a class="btn solid lg" href="/os.html">Launch NovaOS</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <img src="/nova.svg" width="24" height="24" alt="" />
+          <div>
+            <b>NovaOS 11</b>
+            <span>NovaGX edition · build 2026.12</span>
+          </div>
+        </div>
+        <nav aria-label="Footer">
+          <a href="/os.html">Desktop</a>
+          <a href="/downloads/novaos-11.zip" download>Download</a>
+          <a href="#features">Features</a>
+          <a href="#limits">Limits</a>
+        </nav>
+        <p class="footer-note">
+          Independent project. Not affiliated with Microsoft. Windows is a trademark of Microsoft Corporation.
+        </p>
+      </div>
+    </footer>
+
+    <script src="/site/site.js" type="module"></script>
+  </body>
+</html>
